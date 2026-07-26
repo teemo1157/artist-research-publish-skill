@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artist Research & Publish"
+  short_description: "Research artists, prototype, and publish archives"
+  default_prompt: "Use $artist-research-publish to research an artist, archive public works and images, create a reviewed bilingual prototype, and optionally sync to Figma and publish."

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "project_slug": "artist-name",
+  "artist": {
+    "native_name": "待填写",
+    "international_name": "Artist Name",
+    "official_website": "needs_research"
+  },
+  "output_language": "zh-en",
+  "research_boundary": {
+    "statement": "Publicly documented works; exact boundary pending research",
+    "accessed_at": null,
+    "primary_domains": []
+  },
+  "targets": {
+    "figma_url": null,
+    "github_visibility": null,
+    "vercel_project": null
+  }
+}

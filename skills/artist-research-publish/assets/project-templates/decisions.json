@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "visual_references": {
+    "status": "pending",
+    "primary": null,
+    "supporting": [],
+    "approved_at": null
+  },
+  "visual_direction": {
+    "status": "pending",
+    "selection": null,
+    "rules": {},
+    "approved_at": null
+  },
+  "figma_write": {
+    "status": "not_requested",
+    "target_url": null,
+    "approved_at": null
+  },
+  "publishing": {
+    "status": "not_requested",
+    "github_visibility": null,
+    "production_overwrite": false,
+    "approved_at": null
+  }
+}

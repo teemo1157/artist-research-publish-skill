@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "stages": {
+    "preflight": {"status": "pending", "artifacts": [], "notes": []},
+    "research": {"status": "pending", "artifacts": [], "notes": []},
+    "images": {"status": "pending", "artifacts": [], "notes": []},
+    "outputs": {"status": "pending", "artifacts": [], "notes": []},
+    "references": {"status": "pending", "artifacts": [], "notes": []},
+    "directions": {"status": "pending", "artifacts": [], "notes": []},
+    "prototype": {"status": "pending", "artifacts": [], "notes": []},
+    "figma": {"status": "not_requested", "artifacts": [], "notes": []},
+    "publish": {"status": "not_requested", "artifacts": [], "notes": []}
+  }
+}
