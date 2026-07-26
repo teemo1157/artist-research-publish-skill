@@ -43,3 +43,9 @@ and pause before Figma or public production writes.
 - a synthetic self-test that contains no artist media.
 
 The repository does not grant rights to third-party artwork or documentation collected by projects that use the Skill.
+
+## License
+
+The original Skill instructions, scripts, templates, and repository documentation are available under the [MIT License](LICENSE).
+
+The MIT License does not grant rights to third-party artworks, images, publications, or other materials collected by projects that use the Skill.
